@@ -38,7 +38,15 @@
 - **RAG Benchmarking & Ingestion Optimization:** Built an end-to-end **Recall@K / MRR evaluation suite**, accelerated vector ingestion by **3.8x**, and resolved a critical indexing defect that previously silenced 82% of indexed context.
 
 ### Open-Source Ecosystem Contributions
-- **Selenium & Appium & SHAFT_ENGINE:** **contributor** and core contributor at iTestFlow-Agent.
+
+- **[SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)** — Contributor ([PR #18369](https://github.com/SeleniumHQ/selenium/pull/18369) | [Commits](https://github.com/SeleniumHQ/selenium/commits/trunk/?author=Abdelrhman-Ellithy)):
+  - **Kubernetes Dynamic Grid:** Fixed issue `#18304` by decoupling `LocalNode` session inactivity timeouts from Kubernetes monotonic `activeDeadlineSeconds`, preventing premature Pod termination (`DeadlineExceeded`) while preserving operator Job template limits; credited in the **Selenium v4.26 documentation release**.
+
+- **[appium/java-client](https://github.com/appium/java-client)** — Contributor ([PR #2507](https://github.com/appium/java-client/pull/2507), [PR #2510](https://github.com/appium/java-client/pull/2510) | [Commits](https://github.com/appium/java-client/commits/master/?author=Abdelrhman-Ellithy)):
+  - **JDK HTTP & WebSocket Engine (`PR #2507`):** Fixed ignored `wsTimeout` in v11's `JdkHttpClient`, enforcing a single deterministic handshake timer and eliminating dual-timer races.
+  - **Selenium Bridge & Session Lifecycle (`PR #2510`):** Propagated HTTP version configuration to Selenium `ClientConfig` and synchronized single-`DELETE` `quit()` state across bridged drivers with BiDi cleanup.
+
+- **SHAFT_ENGINE:** Open-source contributor to the unified test automation ecosystem.
 
 ---
 
@@ -112,11 +120,13 @@
 - **ISTQB® Certified Tester — Advanced Level Test Automation Engineer (CTAL-TAE)** (`251105004`)
 - **ISTQB® Certified Tester — Mobile Application Testing (CT-MAT)** (`251007008`)
 - **ISTQB® Certified Tester — Foundation Level (CTFL)** (`240429300`)
-- **AWS Academy Cloud Architecting Certified** ([Verify Badge](https://www.credly.com/badges/df787d09-9718-479a-ac35-b2e322f697e5/))
+- **AWS Academy Cloud Architecting Certified** ([Verify Badge](https://www.credly.com/badges/df787d09-9718-479a-ac35-b2e32f697e5/))
 - **ECPC Contestant (69th Place) | ICPC Pathway**
 - **CompTIA–NASBA DevOps Foundations**
 - **Java Test Automation Path | Test Automation University (TAU)**
+
 ---
+
 ## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/AbdelrahmanEllithy](https://www.linkedin.com/in/AbdelrahmanEllithy/)
