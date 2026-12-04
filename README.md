@@ -46,7 +46,7 @@
   - **JDK HTTP & WebSocket Engine (`PR #2507`):** Fixed ignored `wsTimeout` in v11's `JdkHttpClient`, enforcing a single deterministic handshake timer and eliminating dual-timer races.
   - **Selenium Bridge & Session Lifecycle (`PR #2510`):** Propagated HTTP version configuration to Selenium `ClientConfig` and synchronized single-`DELETE` `quit()` state across bridged drivers with BiDi cleanup.
 
-- **SHAFT_ENGINE:** Open-source contributor to the unified test automation ecosystem.
+- **SHAFT_ENGINE:** Open-source contributor.
 
 ---
 
