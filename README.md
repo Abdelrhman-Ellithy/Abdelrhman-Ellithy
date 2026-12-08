@@ -80,7 +80,7 @@
 
 ## Professional Experience
 
-- **Senior SDET (Principal / Shared Architect)** — *Norconsult Telematics* (Riyadh, KSA)  
+- **Senior SDET (Lead / Shared Resource)** — *Norconsult Telematics* (Riyadh, KSA)  
   Governing automation and performance QA across Saudi Principal Buyer (SPB) / Saudi Aramco & SEC, STC, Tahakom, Center 3, and Ooredoo Oman.
 
 - **Senior SDET** — *Sure Global Technology* (KSA)  
