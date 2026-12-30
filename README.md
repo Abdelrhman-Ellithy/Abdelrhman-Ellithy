@@ -19,9 +19,9 @@
 
 ---
 
-## Flagship Open-Source Systems & AI Architecture
+## Flagship Open-Source Contributions & Systems & AI Architecture
 
-### [Ellithium](https://github.com/Abdelrhman-Ellithy/Ellithium) - Unified AI-Powered Test Automation Framework
+#### [Ellithium](https://github.com/Abdelrhman-Ellithy/Ellithium) - Unified AI-Powered Test Automation Framework
 *Officially recommended within the **Selenium Ecosystem** and published on **Maven Central**.*
 
 - **Multi-Platform & Database Core:** Unified automation engine for **Web, Mobile (Appium), API (REST Assured), and SQL/NoSQL Databases**, supporting BDD/Non-BDD execution, parallel cross-browser runs, Allure/Log4j2 telemetry, CI/CD gates (Jenkins, GitHub Actions, Azure DevOps), and cloud grids (BrowserStack, LambdaTest, Sauce Labs).
@@ -30,24 +30,22 @@
 
 - **Smart Codegen & Live Execution Assistant:** Records browser interactions to generate clean Page Object Models (POM), adapts running sessions via natural language, and synthesizes automated BDD/TestNG scripts directly from manual test cases.
 
-### [iTestFlow-Agent](https://github.com/iTestFlow/iTestFlow-Agent) - Local Hybrid RAG & QA Orchestration
+#### [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) — Contributor ([PR #18369](https://github.com/SeleniumHQ/selenium/pull/18369) | [Commits](https://github.com/SeleniumHQ/selenium/commits/trunk/?author=Abdelrhman-Ellithy)):
+  - **Kubernetes Dynamic Grid:** Fixed issue `#18304` by decoupling `LocalNode` session inactivity timeouts from Kubernetes monotonic `activeDeadlineSeconds`, preventing premature Pod termination (`DeadlineExceeded`) while preserving operator Job template limits; credited in the **Selenium v4.26 documentation release**.
+
+#### [appium/java-client](https://github.com/appium/java-client) — Contributor ([PR #2507](https://github.com/appium/java-client/pull/2507), [PR #2510](https://github.com/appium/java-client/pull/2510) | [Commits](https://github.com/appium/java-client/commits/master/?author=Abdelrhman-Ellithy)):
+  - **JDK HTTP & WebSocket Engine (`PR #2507`):** Fixed ignored `wsTimeout` in v11's `JdkHttpClient`, enforcing a single deterministic handshake timer and eliminating dual-timer races.
+  - **Selenium Bridge & Session Lifecycle (`PR #2510`):** Propagated HTTP version configuration to Selenium `ClientConfig` and synchronized single-`DELETE` `quit()` state across bridged drivers with BiDi cleanup.
+
+---
+#### [iTestFlow-Agent](https://github.com/iTestFlow/iTestFlow-Agent) - Local Hybrid RAG & QA Orchestration
 *Core AI Systems Architect overhauling retrieval infrastructure for AI-driven Requirements Analysis, Test Case Design, Gap Analysis, and Effort Estimation.*
 
 - **Hybrid Search & Reranking Pipeline:** Resolved 28 production issues (`PR #44`) by engineering a local hybrid retrieval engine combining **PostgreSQL FTS**, **trigram matching**, and a **137MB ONNX bi-encoder** fused via **Reciprocal Rank Fusion (RRF)** alongside a **23MB cross-encoder reranker** and a domain relationship graph.
 
 - **RAG Benchmarking & Ingestion Optimization:** Built an end-to-end **Recall@K / MRR evaluation suite**, accelerated vector ingestion by **3.8x**, and resolved a critical indexing defect that previously silenced 82% of indexed context.
 
-### Open-Source Ecosystem Contributions
-
-- **[SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)** — Contributor ([PR #18369](https://github.com/SeleniumHQ/selenium/pull/18369) | [Commits](https://github.com/SeleniumHQ/selenium/commits/trunk/?author=Abdelrhman-Ellithy)):
-  - **Kubernetes Dynamic Grid:** Fixed issue `#18304` by decoupling `LocalNode` session inactivity timeouts from Kubernetes monotonic `activeDeadlineSeconds`, preventing premature Pod termination (`DeadlineExceeded`) while preserving operator Job template limits; credited in the **Selenium v4.26 documentation release**.
-
-- **[appium/java-client](https://github.com/appium/java-client)** — Contributor ([PR #2507](https://github.com/appium/java-client/pull/2507), [PR #2510](https://github.com/appium/java-client/pull/2510) | [Commits](https://github.com/appium/java-client/commits/master/?author=Abdelrhman-Ellithy)):
-  - **JDK HTTP & WebSocket Engine (`PR #2507`):** Fixed ignored `wsTimeout` in v11's `JdkHttpClient`, enforcing a single deterministic handshake timer and eliminating dual-timer races.
-  - **Selenium Bridge & Session Lifecycle (`PR #2510`):** Propagated HTTP version configuration to Selenium `ClientConfig` and synchronized single-`DELETE` `quit()` state across bridged drivers with BiDi cleanup.
-
----
-
+  
 ## Research, Publications & Cross-Language Libraries
 
 ### Numerical Root-Finding Algorithms & [HybridRoots](https://github.com/Abdelrhman-Ellithy/hybridroots)
